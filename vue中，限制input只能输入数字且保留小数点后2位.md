@@ -2,8 +2,8 @@
 
 ***
 
- formatNum(e, p) {
+` formatNum(e, p) {
             // 通过正则过滤小数点后两位
             this.dataObj[p] = (e.target.value.match(/^\d*(\.?\d{0,2})/g)[0]) || null
-        }
+        }`
 
